@@ -62,6 +62,8 @@ sudo apt-get install python-dev python-numpy libtbb2 libtbb-dev libjpeg-dev libp
 
 ### Using cuda
 
+Follow [Nvidia oficial installation guide](http://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#ubuntu-installation) to install cuda version 8.0.
+
 ## Build and Install
 
 Download file and move to the `/opencv` folder
