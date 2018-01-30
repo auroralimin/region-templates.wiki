@@ -1,6 +1,4 @@
-# Building Region-Templates.js
-
-## Preparing workspace
+# Preparing workspace
 
 Assuming: 
 - You have no previous dependency installed
