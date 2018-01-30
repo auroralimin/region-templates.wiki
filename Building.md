@@ -39,28 +39,32 @@ for better organization, your workspace should look like
 
 after everythins is downloaded, clone the repository into `/project` folder
 
-## Installing Opencv 
+# Installing Opencv 
+
+## Pre-requisites
+
 Requirements as noted on the [Opencv install guide](http://docs.opencv.org/2.4/doc/tutorials/introduction/linux_install/linux_install.html)
 
-
-compiler
+### Compiler
 ```
 sudo apt-get install build-essential
 ```
 
-required
+### Mandatory
 ```
 sudo apt-get install cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev
 ```
 
-optional
+### Optional
 ```
 sudo apt-get install python-dev python-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libjasper-dev libdc1394-22-dev
 ```
 
-download file and move to the `/opencv` folder
+### Using cuda
 
-### To build and install
+## Build and Install
+
+Download file and move to the `/opencv` folder
 
 inside `/opencv` folder
 ```
@@ -71,11 +75,11 @@ make -j$(nproc)
 sudo make install
 ```
 
-## Installing InsightToolkit
+# Installing InsightToolkit
+
+## Build and Install
 
 download file and move to the `/itk` folder
-
-### To build and install
 
 inside `/itk` folder
 ```
@@ -98,11 +102,10 @@ then build
 make -j$(nproc)
 ```
 
-## Installing Nscale
+# Installing Nscale
 
+## Build and Install
 clone the repository inside `/ns` folder
-
-### To build and install
 
 inside `/ns` folder
 ```
@@ -127,9 +130,10 @@ make -j$(nproc)
 
 NOTE: it may give errors of vars `NSCALE_VERSION_MAJOR` and `NSCALE_VERSION_MINOR`, press `e` to continue and ignore.
 
-## Installing Yi's library
+# Installing Yi's library
 
-prerequisite
+## Pre-requisites
+
 ```
 sudo apt install libopenslide-dev
 sudo ln -s /usr/lib/x86_64-linux-gnu/libopenslide.so /usr/lib/libopenslide.so
@@ -139,7 +143,7 @@ inside `/workspace` folder
 cp project/region-templates/runtime/regiontemplates/external-src/yi-src-multi.tar.gz ./libs/yi/
 ```
 
-### To build and install
+## Build and Install
 
 inside `/yi` folder
 
@@ -165,11 +169,11 @@ then build
 make -j$(nproc)
 ```
 
-## Installing Active Harmony
+# Installing Active Harmony
+
+## Build and Install
 
 download file and move to the `/ah` folder
-
-### To build and install
 
 inside `/ah` folder
 ```
@@ -185,14 +189,14 @@ something like
 export HARMONY_HOME=/home/$USER/Desktop/workspace/ah/activeharmony-4.6.0
 ```
 
-## Installing Hadoop-GIS
+# Installing Hadoop-GIS
+
+## Build and Install
 
 inside `/workspace` folder
 ```
 cp project/region-templates/runtime/regiontemplates/external-src/hadoopgis/ ./libs/
 ```
-
-### To build and install
 
 inside `/hadoopgis` folder
 
@@ -203,9 +207,9 @@ sudo bash installhadoopgis.sh
 
 NOTE: it builds to `/build` folder inside `/hadoopgis`
 
-## Installing Region-Templates
+# Installing Region-Templates
 
-### To build
+## Build
 
 inside `/project` folder
 ```
