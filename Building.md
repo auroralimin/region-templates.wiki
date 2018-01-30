@@ -72,6 +72,17 @@ inside `/opencv` folder
 ```
 unzip opencv-2.4.9.zip
 cd build
+```
+
+### Without cuda
+```
+cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local ../opencv-2.4.9/
+make -j$(nproc)
+sudo make install
+```
+
+### Using cuda
+```
 cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local ../opencv-2.4.9/
 make -j$(nproc)
 sudo make install
