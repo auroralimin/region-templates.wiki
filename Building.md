@@ -260,6 +260,10 @@ on the interface
 - press `c` to configure
 - press `g` to generate
 
+if using cuda:
+- turn off CUDA_USE_STATIC_CUDA_RUNTIME
+- turn on USE_CUDA
+
 then build
 ```
 make -j$(nproc)
