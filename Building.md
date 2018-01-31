@@ -69,13 +69,11 @@ Follow [Nvidia oficial installation guide](http://docs.nvidia.com/cuda/cuda-inst
 Download file and move to the `/opencv` folder
 
 inside `/opencv` folder
-```
-unzip opencv-2.4.9.zip
-cd build
-```
 
 ### Without cuda
 ```
+unzip opencv-2.4.9.zip
+cd build
 cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local ../opencv-2.4.9/
 make -j$(nproc)
 sudo make install
@@ -83,7 +81,9 @@ sudo make install
 
 ### Using cuda
 ```
-cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local ../opencv-2.4.9/
+unzip opencv-2.4.13.5.zip
+cd build
+cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local -D CUDA_GENERATION=<gpu arch> CUDA_USE_STATIC_CUDA_RUNTIME=OFF ../opencv-2.4.13.5
 make -j$(nproc)
 sudo make install
 ```
