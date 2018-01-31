@@ -83,7 +83,7 @@ sudo make install
 ```
 unzip opencv-2.4.13.5.zip
 cd build
-cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local -D CUDA_GENERATION=<gpu arch> CUDA_USE_STATIC_CUDA_RUNTIME=OFF ../opencv-2.4.13.5
+cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local -D CUDA_USE_STATIC_CUDA_RUNTIME=OFF -D WITH_CUDA=ON ../opencv-2.4.13.5
 make -j$(nproc)
 sudo make install
 ```
@@ -126,6 +126,12 @@ cd nscale
 git checkout daac7ff
 cd ../build
 ccmake ../nscale
+```
+
+If using cuda:
+
+```
+cmake -DCUDA_USE_STATIC_CUDA_RUNTIME=OFF .
 ```
 
 on the interface
